@@ -266,6 +266,10 @@ ABTalks focuses on a practical student problem: maintaining consistency while bu
 
 GitHub: https://github.com/krajkaran995-afk/workings
 
+## Live Link
+
+splendorous-pixie-7bc9b7.netlify.app
+
 ---
 
 **ABTalks — Build consistently. Learn by doing. Ship your work.**
