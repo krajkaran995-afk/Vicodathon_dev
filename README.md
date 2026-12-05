@@ -268,7 +268,7 @@ GitHub: https://github.com/krajkaran995-afk/workings
 
 ## Live Link
 
-splendorous-pixie-7bc9b7.netlify.app
+https://splendorous-pixie-7bc9b7.netlify.app/
 
 ---
 
